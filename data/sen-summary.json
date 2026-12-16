@@ -1,69 +1,69 @@
 {
-  "count": 24248,
+  "count": 24339,
   "start": "2026-07-01T18:11:06.000Z",
-  "end": "2026-12-16T01:27:46.000Z",
+  "end": "2026-12-16T16:31:42.000Z",
   "startTs": 1782929466000,
-  "endTs": 1797384466000,
+  "endTs": 1797438702000,
   "latest": {
-    "t": "2026-12-16T01:27:46.000Z",
-    "ts": 1797384466000,
-    "consum": 6523.0,
-    "medieConsum": 6685.0,
-    "productie": 5391.0,
-    "sold": 1131.0,
-    "carbune": 641.0,
-    "hidrocarburi": 1894.0,
-    "ape": 907.0,
-    "nuclear": 1341.0,
-    "eolian": 548.0,
-    "foto": -15.0,
-    "biomasa": 65.0
+    "t": "2026-12-16T16:31:42.000Z",
+    "ts": 1797438702000,
+    "consum": 8449.0,
+    "medieConsum": 8530.0,
+    "productie": 6812.0,
+    "sold": 1637.0,
+    "carbune": 635.0,
+    "hidrocarburi": 1967.0,
+    "ape": 1503.0,
+    "nuclear": 1340.0,
+    "eolian": 1012.0,
+    "foto": 30.0,
+    "biomasa": 67.0
   },
   "stats": {
     "consum": {
       "min": 2716.0,
       "max": 9221.0,
-      "avg": 5864.8
+      "avg": 5871.9
     },
     "medieConsum": {
       "min": 2791.0,
       "max": 9083.0,
-      "avg": 5864.9
+      "avg": 5872.1
     },
     "productie": {
       "min": 2133.0,
       "max": 9795.0,
-      "avg": 5346.1
+      "avg": 5350.3
     },
     "carbune": {
       "min": 334.0,
       "max": 1239.0,
-      "avg": 710.8
+      "avg": 710.5
     },
     "hidrocarburi": {
       "min": 226.0,
       "max": 2558.0,
-      "avg": 1303.1
+      "avg": 1305.3
     },
     "ape": {
       "min": 188.0,
       "max": 2329.0,
-      "avg": 1096.9
+      "avg": 1097.2
     },
     "nuclear": {
       "min": 0.0,
       "max": 1352.0,
-      "avg": 521.9
+      "avg": 524.9
     },
     "eolian": {
       "min": -26.0,
       "max": 3243.0,
-      "avg": 926.2
+      "avg": 926.1
     },
     "foto": {
       "min": -20.0,
       "max": 3453.0,
-      "avg": 644.7
+      "avg": 643.6
     },
     "biomasa": {
       "min": 10.0,
@@ -73,7 +73,7 @@
     "sold": {
       "min": -3383.0,
       "max": 3425.0,
-      "avg": 518.4
+      "avg": 521.4
     }
   },
   "sources": [
@@ -87,11 +87,11 @@
   ],
   "renewableShareAvg": 51.0,
   "balance": {
-    "importSamples": 16675,
+    "importSamples": 16766,
     "exportSamples": 7561,
-    "importShare": 68.8,
-    "avgImport": 1127.1,
+    "importShare": 68.9,
+    "avgImport": 1128.1,
     "avgExport": -823.0,
-    "netAvg": 518.4
+    "netAvg": 521.4
   }
 }
