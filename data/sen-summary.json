@@ -1,79 +1,79 @@
 {
-  "count": 24339,
+  "count": 24457,
   "start": "2026-07-01T18:11:06.000Z",
-  "end": "2026-12-16T16:31:42.000Z",
+  "end": "2026-12-17T12:09:22.000Z",
   "startTs": 1782929466000,
-  "endTs": 1797438702000,
+  "endTs": 1797509362000,
   "latest": {
-    "t": "2026-12-16T16:31:42.000Z",
-    "ts": 1797438702000,
-    "consum": 8449.0,
-    "medieConsum": 8530.0,
-    "productie": 6812.0,
-    "sold": 1637.0,
-    "carbune": 635.0,
-    "hidrocarburi": 1967.0,
-    "ape": 1503.0,
-    "nuclear": 1340.0,
-    "eolian": 1012.0,
-    "foto": 30.0,
-    "biomasa": 67.0
+    "t": "2026-12-17T12:09:22.000Z",
+    "ts": 1797509362000,
+    "consum": 7035.0,
+    "medieConsum": 7473.0,
+    "productie": 6639.0,
+    "sold": 395.0,
+    "carbune": 640.0,
+    "hidrocarburi": 1878.0,
+    "ape": 745.0,
+    "nuclear": 1310.0,
+    "eolian": 298.0,
+    "foto": 1708.0,
+    "biomasa": 57.0
   },
   "stats": {
     "consum": {
       "min": 2716.0,
       "max": 9221.0,
-      "avg": 5871.9
+      "avg": 5880.1
     },
     "medieConsum": {
       "min": 2791.0,
       "max": 9083.0,
-      "avg": 5872.1
+      "avg": 5880.2
     },
     "productie": {
       "min": 2133.0,
       "max": 9795.0,
-      "avg": 5350.3
+      "avg": 5354.1
     },
     "carbune": {
       "min": 334.0,
       "max": 1239.0,
-      "avg": 710.5
+      "avg": 710.3
     },
     "hidrocarburi": {
       "min": 226.0,
       "max": 2558.0,
-      "avg": 1305.3
+      "avg": 1308.6
     },
     "ape": {
       "min": 188.0,
       "max": 2329.0,
-      "avg": 1097.2
+      "avg": 1098.5
     },
     "nuclear": {
       "min": 0.0,
       "max": 1352.0,
-      "avg": 524.9
+      "avg": 528.8
     },
     "eolian": {
       "min": -26.0,
       "max": 3243.0,
-      "avg": 926.1
+      "avg": 923.8
     },
     "foto": {
       "min": -20.0,
       "max": 3453.0,
-      "avg": 643.6
+      "avg": 641.4
     },
     "biomasa": {
       "min": 10.0,
       "max": 78.0,
-      "avg": 60.3
+      "avg": 60.4
     },
     "sold": {
       "min": -3383.0,
       "max": 3425.0,
-      "avg": 521.4
+      "avg": 525.8
     }
   },
   "sources": [
@@ -85,13 +85,13 @@
     "foto",
     "biomasa"
   ],
-  "renewableShareAvg": 51.0,
+  "renewableShareAvg": 50.9,
   "balance": {
-    "importSamples": 16766,
+    "importSamples": 16884,
     "exportSamples": 7561,
-    "importShare": 68.9,
-    "avgImport": 1128.1,
+    "importShare": 69.0,
+    "avgImport": 1130.2,
     "avgExport": -823.0,
-    "netAvg": 521.4
+    "netAvg": 525.8
   }
 }
